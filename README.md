@@ -21,7 +21,7 @@ Face Transform service access is restricted; this package requires an applicatio
 Sign in to Applications and copy the API key from the General Application card.
 
 1. Sign in at [Ace Data Cloud → Applications](https://platform.acedata.cloud/console/applications?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=facetransformn8n_readme_api_key).
-2. Open **General application** and copy its API key, or choose **Manage Keys → Create** to issue a separate n8n key.
+2. Find **General application**. If no key is shown on the card, select **Create API Key** first. Then copy its API key, or choose **Manage Keys → Create** to issue a separate n8n key.
 3. Check Face Transform access, current pricing and balance. If you enable **Allowed APIs**, include `/face/analyze` for the first workflow. Add other `/face/*` paths only for operations you use.
 
 ![Copy an existing Ace Data Cloud key or open Manage Keys](https://raw.githubusercontent.com/AceDataCloud/FaceDify/887fa46ee37d554be8e0be94f37d7413464e894c/_assets/tutorial/get-api-key-en.png)

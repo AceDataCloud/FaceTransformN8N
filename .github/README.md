@@ -18,6 +18,8 @@ n8n Cloud shows verified community nodes in its picker after approval. Check the
 
 ### 2. Get a Key with Face Transform access
 
+Face Transform service access is restricted; this package requires an application that already has access.
+
 Sign in to Applications and copy the API key from the General Application card.
 
 1. Sign in at [Ace Data Cloud → Applications](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=facetransformn8n_readme_api_key).

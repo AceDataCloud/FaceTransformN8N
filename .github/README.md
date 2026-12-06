@@ -30,8 +30,6 @@ Sign in to Applications and copy the API key from the General Application card.
 
 For a separate key, choose a name and expiration, create it, then copy the token.
 
-![Create a separate Ace Data Cloud key](https://raw.githubusercontent.com/AceDataCloud/FaceDify/887fa46ee37d554be8e0be94f37d7413464e894c/_assets/tutorial/create-api-key-en.png)
-
 Copy only the application token. Do not include `Bearer ` or quotation marks. Keep it out of workflow exports and screenshots.
 
 ### 3. Save the credential in n8n
